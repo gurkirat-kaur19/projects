@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            display: flex;
+            border: 2px solid black;
+            margin: 5px;
+            width: 900px;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+        }
+        .image img{
+           width: 220px;
+        }
+        .text h1 , p{
+            padding: 2px 0px;
+        }
+        .image{
+            position: relative;
+        }
+        .image .capsule{
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            z-index: 10;
+            background-color: rgb(35, 30, 30);
+            padding: 3px;
+            border-radius: 3px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="card">
+    <div class="image">
+        <img src="https://i.ytimg.com/vi/tVzUXW6siu0/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCKktmHuXV_macV6MoUwhKxwzXJ7w" alt="">
+        <div class="capsule">31:06</div>
+    </div>
+    <div class="text">
+        <h1>Installing VS Code & How website Work | Sigma Web Devlopment - Tutorial #1</h1>
+        <p>CodeWithHarry . 727K views . 2 months ago</p>
+    </div>
+     </div>
+    </div>
+    <script src="createCard.js"></script>
+</body>
+</html>
